@@ -1,23 +1,25 @@
-# TÍTULO DO PROJETO
+# CLICK HEALTH
 
-`CURSO`
+`ANÁLISE E DESENVOLVIMENTO DE SISTEMAS`
 
-`DISCIPLINA`
+`Projeto: Desenvolvimento de uma aplicação interativa`
 
-`SEMESTRE`
+`2 semestre de 2025 - Eixo 2`
 
 Descrever resumidamente, em um ou dois parágrafos, o projeto que está sendo desenvolvido.
 
 ## Integrantes
 
-* Nome completo do aluno 1
-* Nome completo do aluno 2
-* Nome completo do aluno 3
-* Nome completo do aluno 4
+<li>Carolina Mariana Aparecida Ferreira de Almeida</li>
+<li>Eduardo Rodrigues Singulano</li>
+<li>Helen Lagares da Silva</li>
+<li>Karine Luara de Oliveira Xavier da Silva</li>
+<li>Marcos Antonio Pires De Souza</li>
+<li>Tainan Marques Gadelha</li>
 
 ## Orientador
 
-* Nome completo do professor
+* José Wilson da Costa
 
 ## Instruções de Instalação, Execução e Acesso
 
