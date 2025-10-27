@@ -27,7 +27,11 @@ O grupo deve distribuir de forma coerente o conteúdo a ser apresentado, dentro 
 
 ## Vídeo de apresentação - Etapa 01
 
-Inclua aqui o vídeo de APRESENTAÇÃO INICIAL do projeto produzido na Etapa 01.
+
+https://github.com/user-attachments/assets/bb3ad827-73ce-4214-a5e3-785242c0b07f
+
+
+
 
 ## Vídeo de apresentação - Etapa 05
 
