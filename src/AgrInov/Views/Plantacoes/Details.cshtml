@@ -1,0 +1,116 @@
+﻿@model AgrInov.Models.Plantacao
+
+@{
+    ViewData["Title"] = "Details";
+}
+
+<h1 class="fs-3 mb-5">Plantações → Detalhes</h1>
+
+<div class="d-flex justify-content-end align-items-center gap-2 my-4">
+    <a asp-action="Edit" asp-route-id="@Model?.Id" class="btn btn-dark">Editar</a>
+</div>
+
+<div id="map" class="agr-map"></div>
+
+@{
+    var alertas = new List<(string tipo, string icone, string titulo, string mensagem, bool temBotao)>
+    {
+        ("warning", "fas fa-exclamation-triangle", "Alerta Climático", "Previsão de chuvas intensas nos próximos 3 dias. Considere proteger as mudas jovens.", false),
+        ("danger", "fas fa-bug", "Detecção de Pragas", "Possível presença de pulgões detectada na área. Recomenda-se inspeção imediata.", false),
+        ("info", "fas fa-thermometer-half", "Temperatura Elevada", "Temperaturas acima de 35°C previstas. Aumente a frequência de irrigação.", false),
+        ("warning", "fas fa-wind", "Ventos Fortes", "Ventos de até 60 km/h previstos. Verifique a estabilidade das estruturas de suporte.", false),
+        ("danger", "fas fa-spider", "Risco de Fungos", "Condições de umidade favoráveis ao desenvolvimento de fungos. Monitore sinais de doenças.", false),
+        ("success", "fas fa-sun", "Condições Ideais", "Condições climáticas favoráveis para o crescimento. Mantenha o cronograma de cuidados.", false),
+        ("info", "fas fa-calendar-times", "Finalização Próxima", $"A cultura {Model.Cultura?.Nome ?? "Soja"} da plantação #{Model.Id} está próxima do período de finalização. Para alterar a cultura, você precisa adicionar uma nova plantação clicando abaixo:", true)
+    };
+
+    var random = new Random();
+    var alertaSelecionado = alertas[random.Next(alertas.Count)];
+}
+
+<div class="position-fixed" style="top: 20px; right: 20px; z-index: 1050; max-width: 400px;">
+    <div class="alert alert-@alertaSelecionado.tipo alert-dismissible fade show" role="alert">
+        <i class="@alertaSelecionado.icone me-2"></i>
+        <strong>@alertaSelecionado.titulo:</strong> @alertaSelecionado.mensagem
+        @if (alertaSelecionado.temBotao)
+        {
+            <div class="mt-3">
+                <a asp-action="Create" class="btn btn-success btn-sm">
+                    <i class="fas fa-plus me-1"></i>Cadastrar plantação
+                </a>
+            </div>
+        }
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+</div>
+
+<div class="mb-5">
+    <div class="agr-card p-5">
+        <dl class="row">
+            <dt class="col-sm-2">
+                @Html.DisplayNameFor(model => model.AreaDePlantio)
+            </dt>
+            <dd class="col-sm-10">
+                @Html.DisplayFor(model => model.AreaDePlantio.Nome)
+            </dd>
+            <dt class="col-sm-2">
+                @Html.DisplayNameFor(model => model.DataInicio)
+            </dt>
+            <dd class="col-sm-10">
+                @Html.DisplayFor(model => model.DataInicio)
+            </dd>
+            <dt class="col-sm-2">
+                @Html.DisplayNameFor(model => model.DataFimPrevista)
+            </dt>
+            <dd class="col-sm-10">
+                @Html.DisplayFor(model => model.DataFimPrevista)
+            </dd>
+            <dt class="col-sm-2">
+                @Html.DisplayNameFor(model => model.AreaUtilizada)
+            </dt>
+            <dd class="col-sm-10">
+                @Html.DisplayFor(model => model.AreaUtilizada)
+            </dd>
+            <dt class="col-sm-2">
+                @Html.DisplayNameFor(model => model.Status)
+            </dt>
+            <dd class="col-sm-10">
+                @Html.DisplayFor(model => model.Status)
+            </dd>
+            <dt class="col-sm-2">
+                @Html.DisplayNameFor(model => model.Producao)
+            </dt>
+            <dd class="col-sm-10">
+                @Html.DisplayFor(model => model.Producao)
+            </dd>
+            <dt class="col-sm-2">
+                @Html.DisplayNameFor(model => model.Saude)
+            </dt>
+            <dd class="col-sm-10">
+                @Html.DisplayFor(model => model.Saude)
+            </dd>
+            <dt class="col-sm-2">
+                @Html.DisplayNameFor(model => model.Cultura)
+            </dt>
+            <dd class="col-sm-10">
+                @Html.DisplayFor(model => model.Cultura.Nome)
+            </dd>
+            <dt class="col-sm-2">
+                @Html.DisplayNameFor(model => model.Cultura.Recomendacao)
+            </dt>
+            <dd class="col-sm-10">
+                @Html.DisplayFor(model => model.Cultura.Recomendacao)
+            </dd>
+            <dt class="col-sm-2">
+                @Html.DisplayNameFor(model => model.Cultura.Rotacao)
+            </dt>
+            <dd class="col-sm-10">
+                @Html.DisplayFor(model => model.Cultura.Rotacao)
+            </dd>
+        </dl>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index" class="btn btn-info text-white">Voltar</a>
+</div>
