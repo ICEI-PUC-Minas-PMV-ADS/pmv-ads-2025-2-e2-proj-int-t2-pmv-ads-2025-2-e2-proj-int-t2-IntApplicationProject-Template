@@ -9,30 +9,28 @@ Visão geral da interação do usuário pelas telas do sistema e protótipo inte
 
 ## Diagrama de Fluxo
 
-O diagrama apresenta o estudo do fluxo de interação do usuário com o sistema interativo e  muitas vezes sem a necessidade do desenho do design das telas da interface. Isso permite que o design das interações seja bem planejado e gere impacto na qualidade no design do wireframe interativo que será desenvolvido logo em seguida.
+O diagrama de fluxo apresenta de forma visual o percurso das ações dentro do sistema de denúncias. Ele demonstra como o usuário interage com a plataforma desde o acesso inicial até o registro da denúncia, incluindo as etapas de autenticação (opcional), preenchimento do formulário, envio de informações, acompanhamento do status da denúncia e, quando aplicável, a ativação do modo de emergência “Estou em Perigo”. O fluxo também contempla a comunicação segura com as autoridades e a proteção do anonimato do denunciante, garantindo confidencialidade e integridade das informações.
 
-O diagrama de fluxo pode ser desenvolvido com “boxes” que possuem internamente a indicação dos principais elementos de interface - tais como menus e acessos - e funcionalidades, tais como editar, pesquisar, filtrar, configurar - e a conexão entre esses boxes a partir do processo de interação. Você pode ver mais explicações e exemplos https://www.lucidchart.com/blog/how-to-make-a-user-flow-diagram.
+![Diagrama de fluxo](https://github.com/user-attachments/assets/3f4c0eda-fb3d-4268-a2bc-13a873a3fad7)
 
-![Exemplo de Diagrama de Fluxo](img/diagramafluxo2.jpg)
 
-As referências abaixo irão auxiliá-lo na geração do artefato “Diagramas de Fluxo”.
 
-> **Links Úteis**:
-> - [Fluxograma online: seis sites para fazer gráfico sem instalar nada | Produtividade | TechTudo](https://www.techtudo.com.br/listas/2019/03/fluxograma-online-seis-sites-para-fazer-grafico-sem-instalar-nada.ghtml)
 
 ## Wireframes
 
 ![Exemplo de Wireframe](img/wireframe-example.png)
 
-Os wireframes são protótipos utilizados no design de interfaces para representar a estrutura de um site e o relacionamento entre suas páginas. Eles funcionam como ilustrações do layout e da disposição dos elementos essenciais da interface.
+<img width="1012" height="760" alt="image" src="https://github.com/user-attachments/assets/718f2b70-eafe-44c2-bd7c-e021d582a136" />
 
-Nesta seção, é FUNDAMENTAL indicar, para cada tela/wireframe proposto, quais requisitos do projeto estão sendo contemplados por aquela tela.
- 
-> **Links Úteis**:
-> - [Protótipos vs Wireframes](https://www.nngroup.com/videos/prototypes-vs-wireframes-ux-projects/)
-> - [Ferramentas de Wireframes](https://rockcontent.com/blog/wireframes/)
-> - [MarvelApp](https://marvelapp.com/developers/documentation/tutorials/)
-> - [Figma](https://www.figma.com/)
-> - [Adobe XD](https://www.adobe.com/br/products/xd.html#scroll)
-> - [Axure](https://www.axure.com/edu) (Licença Educacional)
-> - [InvisionApp](https://www.invisionapp.com/) (Licença Educacional)
+<img width="782" height="735" alt="image" src="https://github.com/user-attachments/assets/21cb7b09-10ec-4ed0-8bdc-d54bb772c412" />
+
+
+
+O wireframe interativo apresenta a estrutura visual do sistema, demonstrando como a interface será organizada tanto em desktop quanto em dispositivos móveis. Ele reflete a identidade visual da empresa, incluindo cores, tipografia, ícones e elementos gráficos que reforçam a percepção de segurança, confiabilidade e acessibilidade.
+
+Através do wireframe, é possível explorar o fluxo de navegação do usuário, visualizando telas de login, registro de denúncias, acompanhamento do status, suporte e o modo de emergência “Estou em Perigo”. Além disso, contempla a área administrativa, onde os administradores podem visualizar todas as denúncias registradas e atualizar seu status, definindo-as como em análise ou fechadas, garantindo o controle e a gestão eficiente das informações.
+
+Este modelo permite testar a usabilidade, garantindo que a experiência seja intuitiva e responsiva, independente do tamanho da tela ou do dispositivo utilizado.
+
+
+[Link do projeto no figma](https://www.figma.com/design/a7PbFb5Im583u44SAdOPBG/sistema_denuncia_puc?node-id=0-1&t=Y58ptVO80BwBTcaw-1)
