@@ -1,34 +1,40 @@
-# TÍTULO DO PROJETO
+# Atria
 
-`CURSO`
+`Análise de Desenvolvimento de Sistemas`
 
-`DISCIPLINA`
+`Projeto: Desenvolvimento de uma Aplicação Interativa`
 
-`SEMESTRE`
+`2 Semestre`
+<br>
+<br>
+Este projeto é uma plataforma digital colaborativa e gratuita, projetada para combater a desigualdade na educação, oferecendo um espaço exclusivo para a discussão de livros e conteúdos acadêmicos. O objetivo é criar uma comunidade de leitores onde estudantes e profissionais possam aprofundar seus conhecimentos, compartilhar ideias e participar de debates significativos, eliminando a fragmentação de discussões superficiais em outras redes.
 
-Descrever resumidamente, em um ou dois parágrafos, o projeto que está sendo desenvolvido.
 
 ## Integrantes
 
-* Nome completo do aluno 1
-* Nome completo do aluno 2
-* Nome completo do aluno 3
-* Nome completo do aluno 4
+* Denys Makene Maia e Silva
+* Higor Henrique Pereira Zanhe 
+* Ícaro Oliveira de Freitas
+* Isabela Evangelho Bento 
+* João Carlos Pires Padilha França
+* Sendrick Paz Muniz dos Reis 
+* Thiago Luigi Malaquias Borges 
 
 ## Orientador
 
-* Nome completo do professor
+* José Wilson da Costa
+
 
 ## Instruções de Instalação, Execução e Acesso
 
 **Acesso rápido (produção)**
-* URL da aplicação: https://seu-dominio.com/caminho
-* Status: online / instável / em manutenção (atualize conforme o caso)
-* Ambiente: produção / homologação
+* URL da aplicação: [http://higorzanhe-001-site1.stempurl.com/](url)
+* Status: online
+* Ambiente: produção
 
 **Usuário(s) de teste (se houver):**
-* Login: usuario_teste
-* Senha: senha_teste
+* Login: admin@local.test
+* Senha: Admin@123
 
 # Documentação
 
