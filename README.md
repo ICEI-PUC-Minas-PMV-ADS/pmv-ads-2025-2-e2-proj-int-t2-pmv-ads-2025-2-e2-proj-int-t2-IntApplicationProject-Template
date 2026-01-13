@@ -1,34 +1,36 @@
-# TÍTULO DO PROJETO
+# AgrInov
 
-`CURSO`
+`Tecnólogo em Análise e Desenvolvimento de Sistemas - PUC Minas`
 
-`DISCIPLINA`
+`Desenvolvimento de uma Aplicação Interativa`
 
-`SEMESTRE`
+`2º semestre/2025`
 
-Descrever resumidamente, em um ou dois parágrafos, o projeto que está sendo desenvolvido.
+O objetivo geral deste projeto é criar uma aplicação web Back-end que utilize a agricultura de precisão para melhorar a tomada de decisões nas atividades agrícolas.
 
 ## Integrantes
 
-* Nome completo do aluno 1
-* Nome completo do aluno 2
-* Nome completo do aluno 3
-* Nome completo do aluno 4
+* Gabriel Alves Pires
+* Lucas de Souza Santos
+* Mario Guilherme Carvalho 
+* Mateus de Lucena Tavares 
+* Pamela Silva Otéro 
+* Tiago Silva dos Reis
 
 ## Orientador
 
-* Nome completo do professor
+* José Wilson da Costa
 
 ## Instruções de Instalação, Execução e Acesso
 
 **Acesso rápido (produção)**
-* URL da aplicação: https://seu-dominio.com/caminho
-* Status: online / instável / em manutenção (atualize conforme o caso)
-* Ambiente: produção / homologação
+* URL da aplicação: [https://agrinov-b3b2emayh8bmgsft.eastus2-01.azurewebsites.net](https://agrinov-b3b2emayh8bmgsft.eastus2-01.azurewebsites.net)
+* Status: online
+* Ambiente: homologação
 
-**Usuário(s) de teste (se houver):**
-* Login: usuario_teste
-* Senha: senha_teste
+**Usuário(s) de teste:**
+* Login: teste@teste.com
+* Senha: 123123
 
 # Documentação
 
@@ -55,3 +57,4 @@ Descrever resumidamente, em um ou dois parágrafos, o projeto que está sendo de
 # Apresentação
 
 <li><a href="docs/12-Apresentação do Projeto.md"> Apresentação do Projeto</a></li>
+ 
