@@ -1,0 +1,277 @@
+/* --- 1. Configuração (Fonte e Cores) --- */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+
+:root {
+    --atria-primary: #0d6efd;
+    --atria-light-glass: rgba(255, 255, 255, 0.1);
+    --atria-light-text: rgba(255, 255, 255, 0.8);
+    --atria-white: #ffffff;
+}
+
+/* --- 2. Fundo (Background) --- */
+body, html {
+    height: 100%;
+    font-family: 'Roboto', sans-serif;
+}
+
+    body::before {
+        content: "";
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        z-index: -1;
+        background-image: url('../images/library-bg.jpg');
+        background-size: cover;
+        background-position: center;
+        filter: blur(5px) brightness(0.7);
+    }
+
+/* --- 3. BARRA LATERAL (SIDEBAR) --- */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 260px;
+    height: 100vh;
+    z-index: 100;
+    background-color: var(--atria-light-glass);
+    backdrop-filter: blur(15px);
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+}
+
+.sidebar-brand {
+    display: flex;
+    align-items: center;
+    padding: 0.5rem 0.75rem;
+    margin-bottom: 1rem;
+    color: var(--atria-white);
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+#sidebar-logo {
+    height: 40px;
+    width: auto;
+    margin-right: 0.75rem;
+}
+
+.sidebar-nav {
+    list-style: none;
+    padding-left: 0;
+}
+
+    .sidebar-nav .nav-link {
+        display: flex;
+        align-items: center;
+        font-size: 1.1rem;
+        font-weight: 400;
+        color: var(--atria-light-text);
+        padding: 0.75rem;
+        border-radius: 8px;
+        margin-bottom: 0.25rem;
+        text-decoration: none;
+        transition: color 0.15s ease;
+    }
+
+        .sidebar-nav .nav-link i {
+            font-size: 1.25rem;
+            margin-right: 1rem;
+            width: 20px;
+        }
+
+        .sidebar-nav .nav-link:hover {
+            color: var(--atria-primary);
+            background-color: transparent;
+        }
+
+.sidebar-user {
+    margin-top: auto;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    padding-top: 1rem;
+}
+
+    .sidebar-user .nav-link,
+    .sidebar-user .btn {
+        display: flex;
+        align-items: center;
+        text-align: left;
+        font-size: 1rem;
+        color: var(--atria-light-text);
+        padding: 0.5rem 0.75rem;
+        border-radius: 8px;
+        width: 100%;
+    }
+
+        .sidebar-user .nav-link:hover,
+        .sidebar-user .btn:hover {
+            color: var(--atria-white);
+            background-color: var(--atria-light-glass);
+        }
+
+        .sidebar-user .nav-link i,
+        .sidebar-user .btn i {
+            font-size: 1.2rem;
+            margin-right: 1rem;
+            width: 20px;
+        }
+
+/* --- 4. O CONTEÚDO PRINCIPAL --- */
+
+/* MUDANÇA (FIX DO RODAPÉ): 
+  Isso faz o contêiner principal ter no mínimo a altura da tela
+  e se comportar como uma coluna flex, o que força o 'mt-auto' 
+  do rodapé a funcionar e empurrá-lo para baixo.
+*/
+.main-content {
+    margin-left: 260px;
+    width: calc(100% - 260px);
+    /* Regras novas */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+    .main-content main {
+        flex-shrink: 0;
+    }
+
+/* MUDANÇA (FIX COR DO TEXTO): 
+  Regras mais específicas para forçar o texto da homepage
+  a ficar branco.
+*/
+.home-hero-text h1,
+.home-hero-text .display-4 {
+    color: var(--atria-white) !important;
+}
+
+.home-hero-text p,
+.home-hero-text .lead {
+    color: var(--atria-light-text) !important;
+}
+
+/* --- 5. RESPONSIVIDADE (Telas Pequenas) --- */
+@media (max-width: 992px) {
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+        flex-direction: row;
+        align-items: center;
+        border-right: none;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .sidebar-nav {
+        display: none;
+    }
+
+    .sidebar-brand {
+        margin-bottom: 0;
+    }
+
+    .sidebar-user {
+        margin-top: 0;
+        margin-left: auto;
+        border-top: none;
+        padding-top: 0;
+        display: flex;
+    }
+
+        .sidebar-user .nav-link span,
+        .sidebar-user .btn span {
+            display: none;
+        }
+
+    .main-content {
+        margin-left: 0;
+        width: 100%;
+    }
+}
+
+/* --- 6. Cartão de Página Padronizado (Telas internas) --- */
+.page-container {
+    width: 90%;
+    max-width: 960px;
+    margin: 2.5rem auto;
+}
+
+.page-card {
+    border-radius: 12px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    background-color: #ffffff;
+}
+
+.page-card-header {
+    background-color: #0d2c4b;
+    padding: 1.5rem 2rem;
+    color: #ffffff;
+}
+
+    .page-card-header h1 {
+        margin: 0;
+        font-size: 1.75rem;
+        font-weight: 700;
+    }
+
+.page-card-body {
+    padding: 2rem;
+    color: #212529;
+}
+
+    .page-card-body .table {
+        margin-bottom: 0;
+    }
+
+.page-container-auth {
+    width: 90%;
+    max-width: 500px;
+    margin: 2.5rem auto;
+}
+
+/* --- 7. "Balões" de Vidro da Homepage --- */
+
+/* MUDANÇA (FIX COR DO TEXTO): 
+  Regras mais fortes para garantir que o texto dentro
+  dos balões fique branco e legível.
+*/
+.content-card {
+    background-color: var(--atria-light-glass);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 16px;
+    padding: 2rem;
+    color: var(--atria-white); /* Texto padrão branco */
+    margin: 2rem auto;
+    width: 90%;
+    max-width: 900px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+
+    .content-card h2 {
+        color: var(--atria-white) !important;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+        padding-bottom: 0.5rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .content-card p {
+        color: var(--atria-light-text) !important;
+    }
+
+    .content-card .lead {
+        color: var(--atria-white) !important;
+    }
+
+/* --- 8. Rodapé (Footer) --- */
+/* (Nenhuma regra nova, mas o 'mt-auto' no _Layout.cshtml
+   agora funciona por causa do fix no .main-content) */
+.footer {
+    color: rgba(255, 255, 255, 0.7);
+}
